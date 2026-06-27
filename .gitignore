@@ -1,0 +1,5 @@
+﻿apikey.txt
+*.key
+*.secret
+__pycache__/
+.env
